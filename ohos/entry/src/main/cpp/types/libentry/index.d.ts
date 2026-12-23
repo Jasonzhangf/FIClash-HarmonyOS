@@ -1,0 +1,17 @@
+export const startCore: () => number;
+export const lastError: () => string;
+export const openServiceSession: () => number;
+export const closeServiceSession: (session: number) => void;
+export const sendServiceFrame: (session: number, frame: string) => boolean;
+export const takeServiceFrame: (session: number, timeoutMs: number) => Promise<string>;
+export const adoptFd: (fd: number) => number;
+export const closeFd: (fd: number) => void;
+export const setPlatformHost: (enabled: boolean) => boolean;
+export const startVpnHost: (socketPath: string) => boolean;
+export const waitVpnEvent: (timeoutMs: number) => Promise<string>;
+export const connectVpnHost: (socketPath: string) => number;
+export const sendTunFd: (connection: number, fd: number) => boolean;
+export const sendVpnStatus: (connection: number, state: string, message: string) => boolean;
+export const waitProtectRequest: (connection: number, timeoutMs: number) => Promise<string>;
+export const replyProtect: (connection: number, requestId: number, ok: boolean) => boolean;
+export const closeVpnConnection: (connection: number) => void;

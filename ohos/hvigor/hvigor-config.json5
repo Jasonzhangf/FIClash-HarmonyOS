@@ -1,0 +1,7 @@
+
+{
+  "modelVersion": "5.1.0",
+  "dependencies": {
+    "@ohos/hvigor-ohos-plugin": "6.24.7"
+  }
+}

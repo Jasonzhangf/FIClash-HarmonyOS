@@ -1,0 +1,13 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "FlClash OpenHarmony entry module.",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "@ohos/flutter_ohos": "har/flutter.har",
+    "flutter_native_arm64_v8a": "",
+    "libentry.so": "file:./src/main/cpp/types/libentry"
+  }
+}

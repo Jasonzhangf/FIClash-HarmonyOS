@@ -1,0 +1,21 @@
+{
+  "modelVersion": "5.1.0",
+  "name": "fl_clash",
+  "version": "0.8.93",
+  "description": "FlClash OpenHarmony host project.",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "@ohos/flutter_ohos": "file:./har/flutter.har",
+    "flutter_native_arm64_v8a": "file:./har/flutter_native_arm64_v8a.har"
+  },
+  "devDependencies": {
+    "@ohos/hypium": "1.0.6"
+  },
+  "overrides": {
+    "@ohos/flutter_ohos": "file:./har/flutter.har",
+    "flutter_native_arm64_v8a": "file:./har/flutter_native_arm64_v8a.har",
+    "@ohos/flutter_module": "file:./entry"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "app": {
+    "bundleName": "com.adaway.clash",
+    "vendor": "follow",
+    "versionCode": 2026110401,
+    "versionName": "0.9.5",
+    "icon": "$media:app_icon",
+    "label": "$string:app_name",
+    "maxChildProcess": 4
+  }
+}
